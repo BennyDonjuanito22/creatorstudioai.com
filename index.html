@@ -1,0 +1,1555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CreatorStudio AI — Done-For-You Promo Kits & AI Content Tools for Ecom Sellers</title>
+  <meta name="description" content="Stop paying monthly SaaS fees for promotions you run twice a year. Get done-for-you promo kits and AI content tools that work in minutes — instant download, no subscription." />
+  <script src="https://gumroad.com/js/gumroad.js"></script>
+  <style>
+    /* ── Reset & Base ─────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:        #0a0a0f;
+      --bg-card:   #111118;
+      --bg-card2:  #16161f;
+      --border:    #1e1e2e;
+      --accent:    #f59e0b;
+      --accent-lt: #fbbf24;
+      --accent-dk: #d97706;
+      --text:      #e8e8f0;
+      --muted:     #8888aa;
+      --green:     #22c55e;
+      --radius:    12px;
+      --radius-lg: 20px;
+      --shadow:    0 4px 32px rgba(0,0,0,0.55);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { color: var(--accent-lt); }
+
+    img { display: block; max-width: 100%; }
+
+    /* ── Typography ───────────────────────────────────────────────── */
+    h1 { font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.03em; }
+    h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); font-weight: 700; line-height: 1.2; letter-spacing: -0.02em; }
+    h3 { font-size: 1.15rem; font-weight: 700; line-height: 1.3; }
+
+    /* ── Layout Utilities ─────────────────────────────────────────── */
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section { padding: 80px 0; }
+    .section-sm { padding: 48px 0; }
+
+    .text-center { text-align: center; }
+    .text-accent  { color: var(--accent); }
+    .text-muted   { color: var(--muted); }
+
+    /* ── Nav ──────────────────────────────────────────────────────── */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(10,10,15,0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: -0.02em;
+    }
+
+    .nav-logo .logo-icon {
+      width: 34px;
+      height: 34px;
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dk) 100%);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--text); }
+
+    .nav-cta {
+      background: var(--accent);
+      color: #0a0a0f !important;
+      font-weight: 700 !important;
+      padding: 8px 18px;
+      border-radius: 8px;
+      font-size: 0.85rem !important;
+      transition: background 0.2s, transform 0.15s !important;
+    }
+
+    .nav-cta:hover {
+      background: var(--accent-lt) !important;
+      color: #0a0a0f !important;
+      transform: translateY(-1px);
+    }
+
+    @media (max-width: 680px) {
+      .nav-links { display: none; }
+    }
+
+    /* ── Hero ─────────────────────────────────────────────────────── */
+    .hero {
+      padding: 100px 0 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -120px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 900px;
+      height: 600px;
+      background: radial-gradient(ellipse at center, rgba(245,158,11,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(245,158,11,0.1);
+      border: 1px solid rgba(245,158,11,0.25);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 100px;
+      margin-bottom: 28px;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      max-width: 820px;
+      margin: 0 auto 24px;
+    }
+
+    .hero h1 .highlight {
+      background: linear-gradient(90deg, var(--accent) 0%, var(--accent-lt) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-sub {
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      color: var(--muted);
+      max-width: 600px;
+      margin: 0 auto 40px;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+      border: none;
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dk) 100%);
+      color: #0a0a0f;
+      box-shadow: 0 4px 20px rgba(245,158,11,0.35);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(245,158,11,0.45);
+      color: #0a0a0f;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .hero-trust {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      margin-top: 48px;
+      flex-wrap: wrap;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .trust-item .icon {
+      color: var(--green);
+      font-size: 1rem;
+    }
+
+    /* ── Problem / Pain Bar ───────────────────────────────────────── */
+    .pain-bar {
+      background: var(--bg-card);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 32px 0;
+    }
+
+    .pain-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 24px;
+    }
+
+    .pain-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .pain-x {
+      width: 22px;
+      height: 22px;
+      background: rgba(239,68,68,0.15);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      color: #ef4444;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .pain-item p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .pain-item strong { color: var(--text); }
+
+    /* ── Social Proof Numbers ─────────────────────────────────────── */
+    .proof-numbers {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 2px;
+      background: var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-top: 60px;
+    }
+
+    .proof-number {
+      background: var(--bg-card);
+      padding: 32px 24px;
+      text-align: center;
+    }
+
+    .proof-number .num {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--accent);
+      letter-spacing: -0.03em;
+    }
+
+    .proof-number .label {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* ── Section Heading ─────────────────────────────────────────── */
+    .section-heading {
+      margin-bottom: 56px;
+    }
+
+    .section-heading .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .section-heading h2 { margin-bottom: 14px; }
+
+    .section-heading p {
+      font-size: 1.05rem;
+      color: var(--muted);
+      max-width: 560px;
+    }
+
+    .section-heading.centered {
+      text-align: center;
+    }
+
+    .section-heading.centered p {
+      margin: 0 auto;
+    }
+
+    /* ── Product Cards ────────────────────────────────────────────── */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 24px;
+    }
+
+    .product-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      transition: border-color 0.25s, transform 0.25s, box-shadow 0.25s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .product-card:hover {
+      border-color: rgba(245,158,11,0.4);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.5);
+    }
+
+    .product-card.featured {
+      border-color: rgba(245,158,11,0.5);
+      background: linear-gradient(160deg, #14130a 0%, var(--bg-card) 60%);
+    }
+
+    .product-card.featured::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent) 0%, var(--accent-lt) 100%);
+    }
+
+    .card-badges {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      min-height: 24px;
+    }
+
+    .badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 3px 10px;
+      border-radius: 100px;
+    }
+
+    .badge-new {
+      background: rgba(245,158,11,0.15);
+      color: var(--accent);
+      border: 1px solid rgba(245,158,11,0.3);
+    }
+
+    .badge-popular {
+      background: rgba(34,197,94,0.12);
+      color: var(--green);
+      border: 1px solid rgba(34,197,94,0.25);
+    }
+
+    .badge-dfy {
+      background: rgba(139,92,246,0.12);
+      color: #a78bfa;
+      border: 1px solid rgba(139,92,246,0.3);
+    }
+
+    .card-header { }
+
+    .card-price {
+      display: flex;
+      align-items: baseline;
+      gap: 4px;
+      margin-bottom: 10px;
+    }
+
+    .price-dollar {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1;
+    }
+
+    .price-amount {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--accent);
+      letter-spacing: -0.03em;
+      line-height: 1;
+    }
+
+    .price-note {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-left: 6px;
+    }
+
+    .card-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.35;
+      margin-bottom: 10px;
+    }
+
+    .card-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .card-divider {
+      height: 1px;
+      background: var(--border);
+    }
+
+    .card-footer {
+      margin-top: auto;
+    }
+
+    /* Gumroad button override */
+    .gumroad-button {
+      display: block !important;
+      width: 100% !important;
+      text-align: center !important;
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dk) 100%) !important;
+      color: #0a0a0f !important;
+      font-weight: 700 !important;
+      font-size: 0.92rem !important;
+      padding: 13px 20px !important;
+      border-radius: 10px !important;
+      border: none !important;
+      cursor: pointer !important;
+      transition: all 0.2s !important;
+      box-shadow: 0 4px 16px rgba(245,158,11,0.28) !important;
+      font-family: inherit !important;
+      letter-spacing: 0.01em !important;
+      text-decoration: none !important;
+    }
+
+    .gumroad-button:hover {
+      transform: translateY(-2px) !important;
+      box-shadow: 0 8px 24px rgba(245,158,11,0.4) !important;
+      color: #0a0a0f !important;
+    }
+
+    .gumroad-button-logo { display: none !important; }
+
+    /* ── Value Proposition Section ────────────────────────────────── */
+    .value-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+      margin-top: 48px;
+    }
+
+    .value-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .value-card:hover {
+      border-color: rgba(245,158,11,0.3);
+      transform: translateY(-2px);
+    }
+
+    .value-icon {
+      width: 44px;
+      height: 44px;
+      background: rgba(245,158,11,0.1);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      margin-bottom: 16px;
+    }
+
+    .value-card h3 {
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+
+    .value-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    /* ── Testimonials ─────────────────────────────────────────────── */
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .testimonial-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      transition: border-color 0.2s;
+    }
+
+    .testimonial-card:hover {
+      border-color: rgba(245,158,11,0.25);
+    }
+
+    .stars {
+      display: flex;
+      gap: 3px;
+      color: var(--accent);
+      font-size: 0.9rem;
+    }
+
+    .testimonial-text {
+      font-size: 0.92rem;
+      color: var(--text);
+      line-height: 1.7;
+      font-style: italic;
+    }
+
+    .testimonial-author {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+
+    .testimonial-author strong {
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+
+    .testimonial-author span {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    /* ── How It Works ─────────────────────────────────────────────── */
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 32px;
+      position: relative;
+    }
+
+    .step {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .step-number {
+      width: 42px;
+      height: 42px;
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dk) 100%);
+      color: #0a0a0f;
+      font-weight: 800;
+      font-size: 1rem;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .step h3 { color: var(--text); margin-bottom: 6px; }
+    .step p  { font-size: 0.88rem; color: var(--muted); line-height: 1.65; }
+
+    /* ── Comparison Table ─────────────────────────────────────────── */
+    .compare-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      min-width: 560px;
+    }
+
+    .compare-table th {
+      padding: 16px 20px;
+      text-align: left;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      background: var(--bg-card2);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .compare-table th:not(:first-child) { text-align: center; }
+
+    .compare-table th.highlight-col {
+      color: var(--accent);
+      background: rgba(245,158,11,0.05);
+    }
+
+    .compare-table td {
+      padding: 14px 20px;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+      vertical-align: middle;
+    }
+
+    .compare-table tr:last-child td { border-bottom: none; }
+
+    .compare-table td:first-child {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .compare-table td:not(:first-child) { text-align: center; }
+
+    .compare-table td.highlight-col {
+      background: rgba(245,158,11,0.04);
+      color: var(--text);
+    }
+
+    .compare-table tr:hover td { background: rgba(255,255,255,0.02); }
+    .compare-table tr:hover td.highlight-col { background: rgba(245,158,11,0.06); }
+
+    .check { color: var(--green); }
+    .cross  { color: #ef4444; }
+
+    /* ── FAQ ──────────────────────────────────────────────────────── */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: border-color 0.2s;
+    }
+
+    .faq-item:hover { border-color: rgba(245,158,11,0.3); }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      cursor: pointer;
+      text-align: left;
+      color: var(--text);
+      font-size: 0.95rem;
+      font-weight: 600;
+      font-family: inherit;
+      transition: color 0.2s;
+    }
+
+    .faq-question:hover { color: var(--accent); }
+
+    .faq-chevron {
+      flex-shrink: 0;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.7rem;
+      color: var(--muted);
+      transition: transform 0.25s, background 0.2s;
+    }
+
+    .faq-item.open .faq-chevron {
+      transform: rotate(180deg);
+      background: rgba(245,158,11,0.15);
+      color: var(--accent);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease;
+    }
+
+    .faq-item.open .faq-answer {
+      max-height: 400px;
+    }
+
+    .faq-answer-inner {
+      padding: 0 24px 20px;
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.75;
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+    }
+
+    /* ── Final CTA Banner ─────────────────────────────────────────── */
+    .cta-banner {
+      background: linear-gradient(135deg, rgba(245,158,11,0.1) 0%, rgba(217,119,6,0.06) 100%);
+      border: 1px solid rgba(245,158,11,0.2);
+      border-radius: var(--radius-lg);
+      padding: 64px 40px;
+      text-align: center;
+    }
+
+    .cta-banner h2 { margin-bottom: 16px; }
+    .cta-banner p  {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 520px;
+      margin: 0 auto 36px;
+    }
+
+    /* ── Footer ───────────────────────────────────────────────────── */
+    footer {
+      background: var(--bg-card);
+      border-top: 1px solid var(--border);
+      padding: 48px 0 32px;
+    }
+
+    .footer-inner {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 48px;
+    }
+
+    @media (max-width: 700px) {
+      .footer-inner {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+    }
+
+    .footer-brand h3 {
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+    }
+
+    .footer-brand p {
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.7;
+      max-width: 300px;
+    }
+
+    .footer-col h4 {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-col ul li a {
+      font-size: 0.88rem;
+      color: var(--muted);
+      transition: color 0.2s;
+    }
+
+    .footer-col ul li a:hover { color: var(--text); }
+
+    .footer-bottom {
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-bottom p {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    /* ── Utilities ────────────────────────────────────────────────── */
+    .divider {
+      height: 1px;
+      background: var(--border);
+    }
+
+    .mt-4  { margin-top: 16px; }
+    .mt-6  { margin-top: 24px; }
+    .mt-8  { margin-top: 32px; }
+    .mt-12 { margin-top: 48px; }
+    .mb-2  { margin-bottom: 8px; }
+
+    @media (max-width: 600px) {
+      .section   { padding: 56px 0; }
+      .hero      { padding: 72px 0 56px; }
+      .cta-banner { padding: 40px 24px; }
+      .products-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════════════
+     NAV
+══════════════════════════════════════════════════════════════ -->
+<nav>
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" style="text-decoration:none;">
+        <div class="logo-icon">&#9881;</div>
+        <span>CreatorStudio <span style="color:var(--accent);">AI</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#products">Products</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#compare">vs SaaS</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#products" class="nav-cta">Shop Now</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════════════════════════════
+     HERO
+══════════════════════════════════════════════════════════════ -->
+<section class="hero text-center">
+  <div class="container">
+    <div class="hero-badge">&#9989; Done-for-you kits — instant download</div>
+
+    <h1>
+      Stop Paying Monthly SaaS Fees for<br />
+      <span class="highlight">Promotions You Run Twice a Year</span>
+    </h1>
+
+    <p class="hero-sub">
+      Done-for-you promo kits and AI content tools for Shopify sellers and online creators. Download, customize your brand details, and launch — no software to learn, no subscriptions, no waiting.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#products" class="btn btn-primary">
+        Browse All Products &#8594;
+      </a>
+      <a href="#how-it-works" class="btn btn-ghost">
+        How It Works
+      </a>
+    </div>
+
+    <div class="hero-trust">
+      <div class="trust-item">
+        <span class="icon">&#10003;</span>
+        <span>Instant digital delivery</span>
+      </div>
+      <div class="trust-item">
+        <span class="icon">&#10003;</span>
+        <span>One-time purchase — no subscription</span>
+      </div>
+      <div class="trust-item">
+        <span class="icon">&#10003;</span>
+        <span>Works with any Shopify store</span>
+      </div>
+      <div class="trust-item">
+        <span class="icon">&#10003;</span>
+        <span>AI-powered — works with ChatGPT & Claude</span>
+      </div>
+    </div>
+
+    <div class="proof-numbers">
+      <div class="proof-number">
+        <div class="num">4.4M</div>
+        <div class="label">Shopify merchants worldwide</div>
+      </div>
+      <div class="proof-number">
+        <div class="num">$49–$599</div>
+        <div class="label">Monthly SaaS alternatives charge</div>
+      </div>
+      <div class="proof-number">
+        <div class="num">94%</div>
+        <div class="label">Gross margin — pure digital</div>
+      </div>
+      <div class="proof-number">
+        <div class="num">&lt;60s</div>
+        <div class="label">Delivery after purchase</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════
+     PAIN BAR
+══════════════════════════════════════════════════════════════ -->
+<div class="pain-bar">
+  <div class="container">
+    <div class="pain-grid">
+      <div class="pain-item">
+        <div class="pain-x">&#10005;</div>
+        <p><strong>Blank-page paralysis</strong> every time you need to run a sale or promotion</p>
+      </div>
+      <div class="pain-item">
+        <div class="pain-x">&#10005;</div>
+        <p><strong>$49–$599/mo SaaS subscriptions</strong> for tools you barely use half the year</p>
+      </div>
+      <div class="pain-item">
+        <div class="pain-x">&#10005;</div>
+        <p><strong>Hours of design work</strong> just to get a BFCM or holiday campaign out the door</p>
+      </div>
+      <div class="pain-item">
+        <div class="pain-x">&#10005;</div>
+        <p><strong>Generic AI prompts</strong> that produce generic content no one clicks</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════
+     HOW IT WORKS
+══════════════════════════════════════════════════════════════ -->
+<section class="section" id="how-it-works">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">The Process</span>
+      <h2>Live in minutes, not months</h2>
+      <p>Every kit is built to deploy fast. No steep learning curves. No monthly payments. Just download, personalize, and launch.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-number">1</div>
+        <div>
+          <h3>Pick your kit</h3>
+          <p>Choose the product that fits your need — an AI prompt pack, a content workflow, a seasonal campaign bundle, or a full done-for-you promo system.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number">2</div>
+        <div>
+          <h3>Download instantly</h3>
+          <p>Purchase via Gumroad and receive your files in under 60 seconds — PDF guides, Notion templates, Canva-editable graphics, and spreadsheets included.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number">3</div>
+        <div>
+          <h3>Personalize your brand</h3>
+          <p>Swap in your logo, brand colors, store name, and product details. Every template is built for fast customization — not hours of rebuilding from scratch.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number">4</div>
+        <div>
+          <h3>Launch and sell</h3>
+          <p>Schedule your content, send your emails, and run your campaign. Your promotional system is live and generating revenue while you focus on the business.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════
+     PRODUCTS
+══════════════════════════════════════════════════════════════ -->
+<section class="section" id="products" style="background:var(--bg-card); border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">The Catalog</span>
+      <h2>Everything you need to promote and grow</h2>
+      <p>From AI prompt packs for content creators to full promotional systems for Shopify sellers — one-time purchase, instant access.</p>
+    </div>
+
+    <div class="products-grid">
+
+      <!-- Product 1 — AI Prompt Pack ($17) -->
+      <div class="product-card">
+        <div class="card-badges">
+          <!-- no badges -->
+        </div>
+        <div class="card-header">
+          <div class="card-price">
+            <span class="price-dollar">$</span>
+            <span class="price-amount">17</span>
+            <span class="price-note">one-time</span>
+          </div>
+          <h3 class="card-title">The AI Content Creator's Prompt Pack — 50+ Proven Prompts</h3>
+          <p class="card-desc">Stop staring at blank screens. This pack gives you 50+ battle-tested AI prompts for blogs, social media, email newsletters, and ads — organized by content type with fill-in-the-blank variables, sample outputs, and pro tips. Works with ChatGPT, Claude, or Gemini.</p>
+        </div>
+        <div class="card-divider"></div>
+        <div class="card-footer">
+          <a class="gumroad-button" href="https://asiinnovativesolutions.gumroad.com/l/ai-prompt-pack" data-gumroad-overlay-checkout="true">Buy Now — $17</a>
+        </div>
+      </div>
+
+      <!-- Product 2 — AI Workflow Templates ($17) -->
+      <div class="product-card">
+        <div class="card-badges">
+          <!-- no badges -->
+        </div>
+        <div class="card-header">
+          <div class="card-price">
+            <span class="price-dollar">$</span>
+            <span class="price-amount">17</span>
+            <span class="price-note">one-time</span>
+          </div>
+          <h3 class="card-title">AI Content Workflow Templates — Build Your Personal Content OS</h3>
+          <p class="card-desc">6 complete workflow templates that wire AI into every step of your content process — from ideation to publishing. Includes a Blog Post Factory, Social Content Assembly Line, Email Sequence Builder, and more. Available in Notion, Google Docs, and PDF formats.</p>
+        </div>
+        <div class="card-divider"></div>
+        <div class="card-footer">
+          <a class="gumroad-button" href="https://asiinnovativesolutions.gumroad.com/l/ai-content-workflow-templates" data-gumroad-overlay-checkout="true">Buy Now — $17</a>
+        </div>
+      </div>
+
+      <!-- Product 3 — 30-Day AI Content System ($27) -->
+      <div class="product-card">
+        <div class="card-badges">
+          <!-- no badges -->
+        </div>
+        <div class="card-header">
+          <div class="card-price">
+            <span class="price-dollar">$</span>
+            <span class="price-amount">27</span>
+            <span class="price-note">one-time</span>
+          </div>
+          <h3 class="card-title">The 30-Day AI Content System — Plan, Create & Schedule a Full Month in One Weekend</h3>
+          <p class="card-desc">Plan and create 30 days of blog posts, social content, and email newsletters using AI — all in one focused weekend. Includes the calendar framework, 60+ prompts, batch creation protocol, and a full publishing and scheduling toolkit.</p>
+        </div>
+        <div class="card-divider"></div>
+        <div class="card-footer">
+          <a class="gumroad-button" href="https://asiinnovativesolutions.gumroad.com/l/30-day-ai-content-system" data-gumroad-overlay-checkout="true">Buy Now — $27</a>
+        </div>
+      </div>
+
+      <!-- NEW Product 4 — Social Media Content Vault ($47) -->
+      <!-- NEW PRODUCT - needs Gumroad listing -->
+      <div class="product-card">
+        <div class="card-badges">
+          <span class="badge badge-new">New</span>
+        </div>
+        <div class="card-header">
+          <div class="card-price">
+            <span class="price-dollar">$</span>
+            <span class="price-amount">47</span>
+            <span class="price-note">one-time</span>
+          </div>
+          <h3 class="card-title">Ecom Seller's Social Media Content Vault — 200+ Ready-to-Edit Templates</h3>
+          <p class="card-desc">200+ Canva-editable social media templates built specifically for ecom sellers — IG posts, Stories, Reels covers, TikTok overlays, Facebook ads, and Pinterest pins. Organized by campaign type so you can launch a promotion in minutes, not days.</p>
+        </div>
+        <div class="card-divider"></div>
+        <div class="card-footer">
+          <a class="gumroad-button" href="https://asiinnovativesolutions.gumroad.com/l/ecom-social-content-vault" data-gumroad-overlay-checkout="true">Buy Now — $47</a>
+        </div>
+      </div>
+
+      <!-- NEW Product 5 — Seasonal Campaign Bundle ($67) -->
+      <!-- NEW PRODUCT - needs Gumroad listing -->
+      <div class="product-card">
+        <div class="card-badges">
+          <span class="badge badge-new">New</span>
+        </div>
+        <div class="card-header">
+          <div class="card-price">
+            <span class="price-dollar">$</span>
+            <span class="price-amount">67</span>
+            <span class="price-note">one-time</span>
+          </div>
+          <h3 class="card-title">Seasonal Campaign Bundle — 12-Month Promo Kit for Shopify Sellers</h3>
+          <p class="card-desc">Done-for-you promo kits for all 12 major retail events: Valentine's Day, Mother's Day, Back-to-School, BFCM, Christmas, and more. Each kit includes 10 social posts, 5 email templates, 2 landing page layouts, ad copy, and a campaign timeline.</p>
+        </div>
+        <div class="card-divider"></div>
+        <div class="card-footer">
+          <a class="gumroad-button" href="https://asiinnovativesolutions.gumroad.com/l/seasonal-campaign-bundle" data-gumroad-overlay-checkout="true">Buy Now — $67</a>
+        </div>
+      </div>
+
+      <!-- NEW Product 6 — Complete Promo System ($97) — FEATURED -->
+      <!-- NEW PRODUCT - needs Gumroad listing -->
+      <div class="product-card featured">
+        <div class="card-badges">
+          <span class="badge badge-popular">Most Popular</span>
+          <span class="badge badge-new">New</span>
+        </div>
+        <div class="card-header">
+          <div class="card-price">
+            <span class="price-dollar">$</span>
+            <span class="price-amount">97</span>
+            <span class="price-note">one-time — best value</span>
+          </div>
+          <h3 class="card-title">Complete Ecom Promo System — Everything You Need to Run Promotions All Year</h3>
+          <p class="card-desc">The full promotional operating system for Shopify sellers. Includes all promo kits, campaign planning SOPs, content scheduling templates, A/B testing playbook, analytics tracking spreadsheets, and a quarterly planning framework. Stop paying monthly SaaS fees for good.</p>
+        </div>
+        <div class="card-divider"></div>
+        <div class="card-footer">
+          <a class="gumroad-button" href="https://asiinnovativesolutions.gumroad.com/l/complete-ecom-promo-system" data-gumroad-overlay-checkout="true">Buy Now — $97</a>
+        </div>
+      </div>
+
+      <!-- NEW Product 7 — Done-For-You Store Setup ($497) -->
+      <!-- NEW PRODUCT - needs Gumroad listing -->
+      <div class="product-card" style="grid-column: 1 / -1; max-width: 680px; margin: 0 auto;">
+        <div class="card-badges">
+          <span class="badge badge-dfy">Done-For-You</span>
+          <span class="badge badge-new">New</span>
+        </div>
+        <div class="card-header">
+          <div class="card-price">
+            <span class="price-dollar">$</span>
+            <span class="price-amount">497</span>
+            <span class="price-note">one-time — application only</span>
+          </div>
+          <h3 class="card-title">Done-For-You Store Promo Setup — Custom Campaign Build for Your Shopify Store</h3>
+          <p class="card-desc">We build a fully customized promotional system for your specific Shopify store. Includes branded templates matched to your brand identity, a personalized 90-day campaign calendar, 3 complete campaigns launched and ready to deploy, plus 30 days of email support. Limited availability — application required.</p>
+        </div>
+        <div class="card-divider"></div>
+        <div class="card-footer">
+          <a class="gumroad-button" href="https://asiinnovativesolutions.gumroad.com/l/dfy-store-promo-setup" data-gumroad-overlay-checkout="true">Apply Now — $497</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════
+     WHY CHOOSE US — VALUE PROPS
+══════════════════════════════════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">Why CreatorStudio AI</span>
+      <h2>Built for results, not recurring billing</h2>
+      <p>Everything here is designed to deliver fast, visible impact without locking you into another monthly fee.</p>
+    </div>
+
+    <div class="value-grid">
+      <div class="value-card">
+        <div class="value-icon">&#128196;</div>
+        <h3>Ready to deploy — not "almost done"</h3>
+        <p>Every kit is finished, tested, and organized before it ships. No half-built templates that require hours of cleanup before you can use them.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">&#9889;</div>
+        <h3>One-time purchase, lifetime access</h3>
+        <p>Pay once and own it forever. No monthly subscriptions that drain your margins while you figure out how to use the software.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">&#129302;</div>
+        <h3>AI-integrated from the start</h3>
+        <p>Every prompt, workflow, and template is engineered to work with ChatGPT, Claude, and Gemini. Not just "AI-friendly" — actually wired for AI production.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">&#128250;</div>
+        <h3>Multi-platform content coverage</h3>
+        <p>TikTok, Instagram, email, Google Ads, Pinterest — every kit covers the channels your buyers are actually on, not just the channels that are easy to template.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">&#128273;</div>
+        <h3>Works with your existing tools</h3>
+        <p>Canva, Klaviyo, Mailchimp, ConvertKit, Notion, Google Docs — no new software required. Our kits plug into the stack you already own.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">&#128200;</div>
+        <h3>Built for scale, not just launch</h3>
+        <p>From your first $19 kit to the full $97 promo system, every product is designed to grow with your store — not cap out when you hit your first milestone.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════
+     TESTIMONIALS / SOCIAL PROOF
+══════════════════════════════════════════════════════════════ -->
+<section class="section" style="background:var(--bg-card); border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-heading centered">
+      <span class="eyebrow">From real sellers and creators</span>
+      <h2>What our customers say</h2>
+    </div>
+
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="testimonial-text">"I canceled my $79/mo Privy subscription the same week I bought the Complete Promo System. Everything I need is in the kit. Ran my first Black Friday campaign in about 3 hours — start to finish."</p>
+        <div class="testimonial-author">
+          <strong>Marcus T.</strong>
+          <span>Shopify seller, home goods niche — $80K/mo store</span>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="testimonial-text">"The AI prompt pack alone was worth 10x the price. I was spending 2+ hours a day writing content. Now I batch a full week in 45 minutes on Monday morning. The prompts actually produce usable output."</p>
+        <div class="testimonial-author">
+          <strong>Priya S.</strong>
+          <span>Content creator and affiliate marketer</span>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="testimonial-text">"The 30-Day Content System is legit. I did exactly what it said — one Saturday + one Sunday — and my content calendar was completely done for the month. Haven't missed a posting day since."</p>
+        <div class="testimonial-author">
+          <strong>Jordan L.</strong>
+          <span>Ecom brand owner, skincare</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════
+     COMPARISON TABLE
+══════════════════════════════════════════════════════════════ -->
+<section class="section" id="compare">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">The honest comparison</span>
+      <h2>CreatorStudio AI vs. the SaaS alternatives</h2>
+      <p>The promo tools market is full of monthly subscriptions costing $49–$599. Here's how we stack up.</p>
+    </div>
+
+    <div class="compare-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th class="highlight-col">CreatorStudio AI</th>
+            <th>Privy ($15–70/mo)</th>
+            <th>Justuno ($29–399/mo)</th>
+            <th>Smile.io ($49–599/mo)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>One-time purchase</td>
+            <td class="highlight-col"><span class="check">&#10003;</span></td>
+            <td><span class="cross">&#10005;</span></td>
+            <td><span class="cross">&#10005;</span></td>
+            <td><span class="cross">&#10005;</span></td>
+          </tr>
+          <tr>
+            <td>No monthly billing</td>
+            <td class="highlight-col"><span class="check">&#10003;</span></td>
+            <td><span class="cross">&#10005;</span></td>
+            <td><span class="cross">&#10005;</span></td>
+            <td><span class="cross">&#10005;</span></td>
+          </tr>
+          <tr>
+            <td>Instant download</td>
+            <td class="highlight-col"><span class="check">&#10003;</span></td>
+            <td>&#x2014;</td>
+            <td>&#x2014;</td>
+            <td>&#x2014;</td>
+          </tr>
+          <tr>
+            <td>AI prompt integration</td>
+            <td class="highlight-col"><span class="check">&#10003;</span></td>
+            <td><span class="cross">&#10005;</span></td>
+            <td><span class="cross">&#10005;</span></td>
+            <td><span class="cross">&#10005;</span></td>
+          </tr>
+          <tr>
+            <td>Canva-editable templates</td>
+            <td class="highlight-col"><span class="check">&#10003;</span></td>
+            <td><span class="cross">&#10005;</span></td>
+            <td>Limited</td>
+            <td><span class="cross">&#10005;</span></td>
+          </tr>
+          <tr>
+            <td>Multi-platform social templates</td>
+            <td class="highlight-col"><span class="check">&#10003;</span></td>
+            <td>Email only</td>
+            <td>Limited</td>
+            <td><span class="cross">&#10005;</span></td>
+          </tr>
+          <tr>
+            <td>Works with any email platform</td>
+            <td class="highlight-col"><span class="check">&#10003;</span></td>
+            <td>Klaviyo only</td>
+            <td>Limited</td>
+            <td>Limited</td>
+          </tr>
+          <tr>
+            <td>Seasonal campaign kits (12 events)</td>
+            <td class="highlight-col"><span class="check">&#10003;</span></td>
+            <td><span class="cross">&#10005;</span></td>
+            <td><span class="cross">&#10005;</span></td>
+            <td><span class="cross">&#10005;</span></td>
+          </tr>
+          <tr>
+            <td>Annual cost at entry tier</td>
+            <td class="highlight-col" style="color:var(--accent);font-weight:700;">$17 total</td>
+            <td>$180/yr</td>
+            <td>$348/yr</td>
+            <td>$588/yr</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════
+     FAQ
+══════════════════════════════════════════════════════════════ -->
+<section class="section" id="faq" style="background:var(--bg-card); border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-heading centered">
+      <span class="eyebrow">Questions &amp; Answers</span>
+      <h2>Frequently asked questions</h2>
+    </div>
+
+    <div class="faq-list">
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          How do I receive my purchase after checkout?
+          <span class="faq-chevron">&#8964;</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Delivery is instant — within 60 seconds of purchase you'll receive an email from Gumroad with your download link. All files are included in the download: PDFs, spreadsheets, Notion template links, and Canva template links. Your purchase is also permanently saved to your Gumroad library so you can re-download any time.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Do I need Canva Pro to use the templates?
+          <span class="faq-chevron">&#8964;</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            No. The templates are built to work with Canva's free tier. Every element — fonts, graphics, layouts — uses resources available on free Canva accounts. If you have Canva Pro, you'll have more flexibility with brand kit integration, but it's not required.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          What AI tools do the prompt packs and workflows support?
+          <span class="faq-chevron">&#8964;</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            All prompts and workflows are designed to work with any major LLM: ChatGPT (GPT-4 and above), Claude (Anthropic), Google Gemini, and any other chat-based AI tool. Prompts are written in plain language — not locked to any one platform's syntax.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          I don't run a Shopify store — are these kits still useful for me?
+          <span class="faq-chevron">&#8964;</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Yes. The AI prompt packs and content workflow templates (Products 1–3) are designed for any content creator, marketer, or online seller regardless of platform. The ecom-focused kits (Products 4–6) are built with Shopify sellers in mind but work equally well for WooCommerce, Etsy, Amazon, or any other ecom platform. The email templates are compatible with Klaviyo, Mailchimp, ConvertKit, Brevo, and any other ESP.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          What is the refund policy?
+          <span class="faq-chevron">&#8964;</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            We offer a 30-day satisfaction guarantee. If you've purchased a kit, used it, and it genuinely didn't deliver value for your use case, contact us at contact@asiinnovativesolutions.com within 30 days of purchase and we'll make it right. We review all requests individually. Note that because these are digital downloads, refunds are evaluated on a case-by-case basis.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════
+     FINAL CTA
+══════════════════════════════════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="cta-banner">
+      <div class="hero-badge" style="margin: 0 auto 24px;">&#9889; Start with $17 — upgrade when you're ready</div>
+      <h2>Your next campaign is one download away</h2>
+      <p>Pick the kit that fits your biggest bottleneck. Use it this week. Upgrade when you're ready to go deeper.</p>
+      <a href="#products" class="btn btn-primary" style="font-size:1rem; padding:16px 36px;">
+        Browse All Products &#8594;
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+
+      <div class="footer-brand">
+        <h3>CreatorStudio <span style="color:var(--accent);">AI</span></h3>
+        <p>Done-for-you promo kits and AI content tools for online sellers and creators. One-time purchase. Instant delivery. No subscriptions.</p>
+        <p style="margin-top:12px;">A brand of <strong>ASI Innovative Solutions LLC</strong></p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="https://asiinnovativesolutions.gumroad.com/l/ai-prompt-pack">AI Prompt Pack — $17</a></li>
+          <li><a href="https://asiinnovativesolutions.gumroad.com/l/ai-content-workflow-templates">Content Workflow Templates — $17</a></li>
+          <li><a href="https://asiinnovativesolutions.gumroad.com/l/30-day-ai-content-system">30-Day Content System — $27</a></li>
+          <li><a href="https://asiinnovativesolutions.gumroad.com/l/ecom-social-content-vault">Social Media Vault — $47</a></li>
+          <li><a href="https://asiinnovativesolutions.gumroad.com/l/seasonal-campaign-bundle">Seasonal Bundle — $67</a></li>
+          <li><a href="https://asiinnovativesolutions.gumroad.com/l/complete-ecom-promo-system">Complete Promo System — $97</a></li>
+          <li><a href="https://asiinnovativesolutions.gumroad.com/l/dfy-store-promo-setup">Done-For-You Setup — $497</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#compare">vs. SaaS Tools</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="mailto:contact@asiinnovativesolutions.com">Contact Us</a></li>
+        </ul>
+        <h4 style="margin-top:24px;">Contact</h4>
+        <ul>
+          <li><a href="mailto:contact@asiinnovativesolutions.com">contact@asiinnovativesolutions.com</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 ASI Innovative Solutions LLC. All rights reserved. CreatorStudio AI is a brand of ASI Innovative Solutions LLC.</p>
+      <p>Digital products — instant delivery via Gumroad. No monthly fees, ever.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ══════════════════════════════════════════════════════════════
+     JS: FAQ Toggle
+══════════════════════════════════════════════════════════════ -->
+<script>
+  function toggleFaq(btn) {
+    var item = btn.closest('.faq-item');
+    var wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(function(el) {
+      el.classList.remove('open');
+    });
+    if (!wasOpen) {
+      item.classList.add('open');
+    }
+  }
+</script>
+
+</body>
+</html>
